@@ -1,0 +1,17 @@
+packages:
+  "@hello-pangea/dnd": "Robust drag-and-drop for the Kanban board"
+  "react-hook-form": "Form state management"
+  "@hookform/resolvers": "Zod integration for react-hook-form"
+  "date-fns": "Date formatting for activity timeline"
+  "framer-motion": "Smooth transitions and page animations"
+  "usehooks-ts": "Debounce hook for the search input"
+
+images:
+  - path: "artifacts/crm-frontend/public/images/auth-bg.png"
+    description: "Abstract minimal professional background with soft deep blue and slate gray gradients, very clean and corporate, subtle glassmorphism geometric shapes"
+    aspect_ratio: "16:9"
+
+notes:
+  - "The API is proxying /api to the backend"
+  - "Using memory-based JWT storage per requirements"
+  - "Using provided shadcn/ui components from the boilerplate"
